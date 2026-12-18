@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/psmacloader-logo-dark.svg">
+    <img src=".github/assets/psmacloader-logo-light.svg" alt="PSMacloader" width="640">
+  </picture>
+</p>
+
 # PSMacloader
 
 [![Discord](https://img.shields.io/badge/discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/rG5SHayDP)
