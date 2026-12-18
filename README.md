@@ -1,6 +1,8 @@
 # PSMacloader
 
-Boot macOS on a jailbroken PlayStation 5.
+[![Discord](https://img.shields.io/badge/discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/rG5SHayDP)
+
+Boot macOS on a jailbroken PlayStation 5. Questions, test reports and help: join the [PSMacloader Discord](https://discord.gg/rG5SHayDP).
 
 PSMacloader is a fork of [PSWloader](https://github.com/mr-Native/PSWloader) by mr-Native. It keeps PSWloader's
 GameOS payload and PS5 UEFI firmware, removes the Windows-specific parts, and is being changed to start the
