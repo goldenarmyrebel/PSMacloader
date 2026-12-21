@@ -1,0 +1,4 @@
+linux.patch and bluetooth/ are from https://github.com/ps5-linux/ps5-linux-patches (Linux kernel patches: GPL-2.0-only,
+as the kernel files they patch; bluetooth/ helper scripts under that repo's terms). Included as a hardware reference
+(PS5 platform code arch/x86/platform/ps5, Salina AHCI, "mts" Ethernet, MP1/fan/RTC/HDMI drivers). Not part of
+PSMacloader's own PolyForm-NC code. The repo's firmware/ directory (ps5_vcn.bin, a modified AMD blob) is NOT copied.
