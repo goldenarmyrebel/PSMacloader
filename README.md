@@ -51,6 +51,7 @@ GameOS payload (PSMacloader.elf, from PSWloader's ps5-linux-loader patch)
 | `firmware/` | EDK2 changes, PS5 platform package, ACPI, display bring-up (from PSWloader) |
 | `pswloader/` | The payload patch against ps5-linux-loader (GPL-3.0) |
 | `loader/` | Anathema's UEFI loader (xboot, MIT) with a PS5 profile, see [loader/PS5.md](loader/PS5.md) |
+| `kexts/`, `build/`, `gpu/`, `ps5/` | Anathema driver sources, build pipeline, GPU code and PS5 prior art, see [PS5-CODE-MAP.md](PS5-CODE-MAP.md) |
 | `reference/windows-drivers/` | PSWloader's Windows drivers for Ethernet, power/fan, Wi-Fi and the M.2 GameOS guard, kept as references for macOS kexts |
 | `evidence/` | PSWloader's hardware measurements |
 

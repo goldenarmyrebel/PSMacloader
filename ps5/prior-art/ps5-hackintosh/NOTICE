@@ -1,0 +1,4 @@
+From https://github.com/rodri0x/ps5-hackintosh (MIT, Copyright (c) 2026 rodri0x), copied without .git, docs/ and sce_sys/.
+kexts/PS5SalinaGbE is GPL-2.0-only (its LICENSE-GPL-2.0), a port of the Linux "mts" driver. Monterey 12.7.6 on PS5 Fat via
+OpenCore: the kernel patch generators (tools/make_tscfix.py, make_ierfix.py, make_cachefix.py), PS5SalinaGbE, PS5Bus20Watch,
+PS5GpuProbe and the EDK2 UefiPayload. It targets macOS 12 and XNU 21, not 27: addresses and patch sites do not carry over.
