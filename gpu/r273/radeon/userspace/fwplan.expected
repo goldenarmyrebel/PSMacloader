@@ -1,0 +1,19 @@
+gc_11_5_0_pfp.bin 256 263168 2
+gc_11_5_0_me.bin 256 263168 1
+gc_11_5_0_mec.bin 256 267904 4
+sdma_6_1_0.bin 256 17408 71
+sdma_6_1_0.bin 17664 16896 72
+gc_11_5_0_mes_2.bin 256 132304 33
+gc_11_5_0_mes_2.bin 132560 131072 34
+# gc_11_5_0_mes_2.bin uc_start 0xfffffffff0005000 data_start 0xfffffffff0100000
+gc_11_5_0_mes1.bin 256 107232 81
+gc_11_5_0_mes1.bin 107488 131072 82
+# gc_11_5_0_mes1.bin uc_start 0xfffffffff0005000 data_start 0xfffffffff0100000
+gc_11_5_0_imu.bin 256 66048 68
+gc_11_5_0_imu.bin 66304 66048 69
+gc_11_5_0_rlc.bin 25344 2560 20
+gc_11_5_0_rlc.bin 27904 30592 21
+gc_11_5_0_rlc.bin 58496 66048 26
+gc_11_5_0_rlc.bin 124544 33280 48
+gc_11_5_0_rlc.bin 157824 8704 25
+gc_11_5_0_rlc.bin 256 25088 8
