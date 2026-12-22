@@ -4,7 +4,7 @@ Nothing here has been booted on a PS5. "Reuse" means a starting point, not a wor
 
 | Need | Where | State |
 |---|---|---|
-| Console jailbreak payload + UEFI firmware | `pswloader/`, `firmware/` (PSWloader fork) | firmware builds (`build-e2e.sh`); payload needs the Linux stub kernel, not in the repo |
+| Console jailbreak payload + UEFI firmware | `pswloader/`, `firmware/` (PSWloader fork) | firmware and payload build (`build-e2e.sh`); the payload needs the stage-1 stub from a PSWloader release (`STUB=`) |
 | Loader that starts the macOS 27 kernel | `loader/` (Anathema xboot, MIT) | builds; PS5 DMA-hole profile via `\anathema\xps5` |
 | CPU: AMD Zen 2 cpuid/topology/PAT/TSC and APIC timer | `loader/crates/anathema-xboot/src/main.rs`, `patches.rs` | generic AMD code, same as Zenbook; Zen 2 cache numbers still to be checked on the PS5 |
 | PMC zeroing, IER (ext-APIC), no CMOS RTC | `ps5/prior-art/ps5-hackintosh/tools/make_ierfix.py`, `bringup/`, `ps5/prior-art/ps5-linux-patches/linux.patch` (`ps5_rtc.c`) | macOS 12 patch sites; needs redoing for 27 |
@@ -17,7 +17,7 @@ Nothing here has been booted on a PS5. "Reuse" means a starting point, not a wor
 | Boot args | `ps5/boot-args.example.txt` | unverified starting point |
 
 ## Still missing (not in any repo reachable here)
-- `pswloader-kernel.bin` (Linux stub kernel) to finish `PSMacloader.elf`.
+- The ACPI tables to rebuild the stage-1 stub (`pswloader-kernel.bin`) from source; a release binary is used instead.
 - The Apple KDK (macOS 27.3 kernel/kexts) and the macOS volume: Apple binaries, never committed.
 - AMD/Cirrus/MediaTek and Sony firmware (fetch from linux-firmware or the console).
 - PS5 `hwdump.txt` and ACPI dumps from the inventory stick.
